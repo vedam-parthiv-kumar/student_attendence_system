@@ -1,0 +1,24 @@
+{
+  "name": "scholarsync-sms",
+  "version": "1.0.0",
+  "description": "Full-stack Student Management System with records, attendance, academic details, and analytics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node src/db/initDb.js"
+  },
+  "keywords": [
+    "student-management-system",
+    "express",
+    "mysql",
+    "education"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
